@@ -1,0 +1,4 @@
+ps aux
+kill (python3 policy_engine.py)_PID
+rm -f /users.db
+python3 /policy_engine.py &

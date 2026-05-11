@@ -1,0 +1,8 @@
+1- Open VMware
+2- Open GNS3
+3- Start all nodes
+4- Revert to latest snapshot
+5- Open console of all pcs
+6- Add the routes of all pcs in every pc
+7- Run all the python functions on all pcs
+8-  

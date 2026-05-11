@@ -1,0 +1,4 @@
+ZTNA-V1 = (Client, Policy engine, Gateway, Protected app) pcs + (logging, token expiry demo) features
+ZTNA-V2 = Role based access to the protected app and blacklist token features
+ZTNA-V3 = OTP function when authentication
+ZTNA-V4 = 
